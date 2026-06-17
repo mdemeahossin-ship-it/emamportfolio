@@ -1,0 +1,95 @@
+body {
+  margin: 0;
+  font-family: Arial;
+  background: #0d0d0d;
+  color: white;
+}
+
+/* NAV */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+  background: #111;
+  position: sticky;
+  top: 0;
+}
+
+.logo {
+  font-size: 22px;
+  color: cyan;
+}
+
+nav a {
+  color: white;
+  margin: 0 10px;
+  text-decoration: none;
+}
+
+.hire-btn {
+  background: cyan;
+  border: none;
+  padding: 8px 15px;
+  cursor: pointer;
+}
+
+/* HERO */
+.hero {
+  text-align: center;
+  padding: 80px 20px;
+}
+
+.hero span {
+  color: cyan;
+}
+
+/* SECTIONS */
+section {
+  padding: 50px;
+}
+
+/* SKILLS */
+.skills span {
+  display: inline-block;
+  background: #222;
+  padding: 8px 12px;
+  margin: 5px;
+  border-radius: 6px;
+}
+
+/* PROJECT CARD */
+.card {
+  background: #1a1a1a;
+  padding: 20px;
+  margin: 15px 0;
+  border-radius: 10px;
+}
+
+.private {
+  color: orange;
+}
+
+/* FORM */
+form input, form textarea {
+  width: 100%;
+  margin: 10px 0;
+  padding: 10px;
+  background: #222;
+  border: none;
+  color: white;
+}
+
+form button {
+  background: cyan;
+  padding: 10px;
+  border: none;
+  cursor: pointer;
+}
+
+/* FOOTER */
+footer {
+  text-align: center;
+  padding: 20px;
+  background: #111;
+}
